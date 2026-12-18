@@ -29,19 +29,19 @@ export function ReflectPhase({ xp, stars, bestStreak, worldResults, muted, onCom
       <BgSymbols />
 
       {/* Main Glass Card Frame */}
-      <div className="w-full max-w-4xl max-h-[92vh] bg-[#160b38]/95 border-2 border-purple-400/40 rounded-3xl p-4 sm:p-7 shadow-2xl backdrop-blur-md flex flex-col items-center fade-in-up z-20 my-auto overflow-y-auto">
+      <div className="w-full max-w-4xl max-h-[90vh] bg-[#160b38]/95 border-2 border-purple-400/40 rounded-3xl p-4 sm:p-6 shadow-2xl backdrop-blur-md flex flex-col items-center fade-in-up z-20 my-auto overflow-y-auto">
         
         {/* Glowing Accent Line */}
-        <div className="w-24 h-2 bg-purple-400 rounded-full mb-3 shadow-[0_0_18px_rgba(168,85,247,0.85)] shrink-0" />
+        <div className="w-24 h-2 bg-purple-400 rounded-full mb-2 shadow-[0_0_18px_rgba(168,85,247,0.85)] shrink-0" />
 
         {/* Main Title */}
-        <h2 className="font-display font-900 text-2xl sm:text-4xl text-white mb-4 flex items-center gap-3 shrink-0">
-          <span className="text-3xl sm:text-5xl">🏆</span>
+        <h2 className="font-display font-900 text-2xl sm:text-3xl text-white mb-3 flex items-center gap-3 shrink-0">
+          <span className="text-3xl sm:text-4xl">🏆</span>
           <span>Reflect &amp; Scoreboard</span>
         </h2>
 
         {/* Top 3 Score Cards (Total XP | Stars | Best Streak) */}
-        <div className="grid grid-cols-3 gap-2.5 sm:gap-4 w-full mb-4 shrink-0">
+        <div className="grid grid-cols-3 gap-2.5 sm:gap-4 w-full mb-3 shrink-0">
           <div className="bg-[#1a0e42]/95 border-2 border-purple-400/35 rounded-2xl p-3 sm:p-5 flex flex-col items-center text-center shadow-lg">
             <span className="text-2xl sm:text-3xl mb-1">✨</span>
             <span className="font-display font-900 text-2xl sm:text-4xl text-amber-400 mb-0.5">{xp}</span>
@@ -100,7 +100,7 @@ export function ReflectPhase({ xp, stars, bestStreak, worldResults, muted, onCom
 
             <div className="w-full bg-[#0e0626] border-2 border-purple-400/40 rounded-2xl p-4 flex flex-col relative shadow-inner">
               <textarea
-                rows="3"
+                rows="2"
                 value={reflectionText}
                 onChange={e => setReflectionText(e.target.value)}
                 placeholder="Dear Robo, a number pattern is when..."
