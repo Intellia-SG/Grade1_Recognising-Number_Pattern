@@ -227,16 +227,16 @@ export function PracticeQuiz({ worldIndex, muted, addXp, onFinish }) {
         </div>
 
         {/* Outer Main Quiz Card */}
-        <div className="w-full bg-[#150a36]/95 border-2 border-purple-400/40 rounded-3xl p-4 sm:p-6 shadow-2xl backdrop-blur-md flex flex-col items-center relative">
+        <div className="w-full bg-[#150a36]/95 border-2 border-purple-400/40 rounded-3xl p-4 sm:p-5 shadow-2xl backdrop-blur-md flex flex-col items-center relative">
           
           {/* Top World Header Pill */}
-          <div className="bg-gradient-to-r from-rose-500 via-pink-500 to-rose-500 text-white font-display font-900 text-lg sm:text-xl px-7 py-2 rounded-full shadow-[0_0_25px_rgba(244,63,94,0.75)] mb-4 flex items-center gap-2 shrink-0">
+          <div className="bg-gradient-to-r from-rose-500 via-pink-500 to-rose-500 text-white font-display font-900 text-base sm:text-lg px-6 py-1.5 rounded-full shadow-[0_0_25px_rgba(244,63,94,0.75)] mb-2.5 flex items-center gap-2 shrink-0">
             <span>⭐</span>
             <span>{world.name}</span>
           </div>
 
           {/* Stats Bar: Score Badge | 3 Hearts | Streak Badge */}
-          <div className="w-full flex items-center justify-between px-4 sm:px-12 mb-3 shrink-0">
+          <div className="w-full flex items-center justify-between px-2 sm:px-10 mb-2 shrink-0">
             <div className="bg-[#10072a] border border-purple-400/30 rounded-full px-5 py-2 flex items-center gap-2 shadow-inner">
               <span className="text-amber-400 text-base">⭐</span>
               <span className="font-display font-900 text-white text-sm sm:text-base">{correctCount * 10}</span>
@@ -263,7 +263,7 @@ export function PracticeQuiz({ worldIndex, muted, addXp, onFinish }) {
           </div>
 
           {/* Horizontal Progress Bar */}
-          <div className="w-full h-2.5 bg-purple-950/80 rounded-full mb-5 overflow-hidden border border-purple-500/20 shrink-0">
+          <div className="w-full h-2.5 bg-purple-950/80 rounded-full mb-3.5 overflow-hidden border border-purple-500/20 shrink-0">
             <div
               className="h-full bg-cyan-400 rounded-full transition-all duration-300 shadow-[0_0_14px_rgba(56,189,248,0.85)]"
               style={{ width: `${progressPercent}%` }}
@@ -299,7 +299,7 @@ export function PracticeQuiz({ worldIndex, muted, addXp, onFinish }) {
           ) : (
             <div className="w-full flex flex-col items-center gap-4 flex-1 min-h-0">
               {/* Inner Dark Question Box with Gold Rule Pill Badge */}
-              <div className="w-full bg-[#0c0520] border-2 border-purple-400/30 rounded-3xl p-5 sm:p-6 flex flex-col items-center relative shadow-inner mt-2">
+              <div className="w-full bg-[#0c0520] border-2 border-purple-400/30 rounded-3xl p-4 sm:p-5 flex flex-col items-center relative shadow-inner mt-2">
                 {/* Rule Pill Badge on Top Edge */}
                 <div className="bg-gradient-to-r from-amber-400 to-yellow-300 text-slate-950 font-display font-900 text-xs sm:text-sm px-6 py-1.5 rounded-full shadow-[0_0_18px_rgba(250,204,21,0.7)] absolute -top-4 tracking-wider uppercase">
                   ✦ {qData.ruleLabel}
