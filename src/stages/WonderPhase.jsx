@@ -209,26 +209,26 @@ export function WonderPhase({ muted, onNext }) {
     <div className="flex-1 min-h-0 flex flex-col items-center justify-center p-2 sm:p-4 relative overflow-hidden select-none z-10">
       <BgSymbols />
 
-      <div className="w-full max-w-4xl max-h-[92vh] glass-card flex flex-col items-center text-center fade-in-up z-20 my-auto py-4 sm:py-5 px-4 sm:px-7 overflow-y-auto">
+      <div className="w-full max-w-4xl max-h-[90vh] glass-card flex flex-col items-center text-center fade-in-up z-20 my-auto py-3 sm:py-4 px-4 sm:px-7 overflow-y-auto">
         {/* Glowing Phase Band */}
-        <div className="phase-band phase-band--wonder mb-2 shrink-0" />
+        <div className="phase-band phase-band--wonder mb-1.5 shrink-0" />
 
-        <div className="flex items-center gap-2 mb-1 shrink-0">
+        <div className="flex items-center gap-2 mb-0.5 shrink-0">
           <span className="text-purple-300 font-display font-800 text-xs sm:text-sm tracking-wider uppercase">
             Phase 1: Wonder &amp; Curiosity
           </span>
         </div>
 
-        <h2 className="text-section-heading text-purple-100 text-2xl sm:text-4xl mb-2.5 shrink-0">
+        <h2 className="text-section-heading text-purple-100 text-2xl sm:text-3xl md:text-4xl mb-2 shrink-0">
           The Magic Number Garden
         </h2>
 
         {/* Magic Number Garden Storybook Scene */}
-        <div className="w-full rounded-2xl border-2 border-purple-400/35 overflow-hidden relative shadow-2xl mb-3 shrink-0 bg-[#120836]">
+        <div className="w-full rounded-2xl border-2 border-purple-400/35 overflow-hidden relative shadow-2xl mb-2.5 shrink-0 bg-[#120836]">
           <img
             src="/assets/images/wonder_garden.png"
             alt="The Magic Number Garden"
-            className="w-full h-36 sm:h-52 md:h-56 object-cover object-bottom opacity-95"
+            className="w-full h-32 sm:h-44 md:h-48 object-cover object-bottom opacity-95"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0d0626]/40 via-transparent to-transparent pointer-events-none" />
 
@@ -277,14 +277,14 @@ export function WonderPhase({ muted, onNext }) {
         </div>
 
         {/* Garden Story Box */}
-        <div className="w-full bg-[#1e143c]/90 border border-purple-400/30 rounded-2xl px-4 py-3 mb-3 flex flex-col items-center shadow-xl shrink-0">
-          <p className="text-slate-100 text-sm sm:text-base md:text-lg font-extrabold leading-relaxed max-w-2xl">
+        <div className="w-full bg-[#1e143c]/90 border border-purple-400/30 rounded-2xl px-4 py-2.5 mb-2.5 flex flex-col items-center shadow-xl shrink-0">
+          <p className="text-slate-100 text-sm sm:text-base font-extrabold leading-relaxed max-w-2xl">
             Hello, little explorer! Welcome to the Magic Number Garden! Look! These magical flowers have numbers on them. But something interesting is happening. The numbers are appearing again and again in a special order! Can you discover the secret?
           </p>
         </div>
 
         {/* Single Curiosity Question Pill */}
-        <div className="flex items-center gap-3 bg-[#14082c]/85 border-2 border-amber-400/45 rounded-full px-5 py-2 mb-3.5 shadow-lg shrink-0">
+        <div className="flex items-center gap-3 bg-[#14082c]/85 border-2 border-amber-400/45 rounded-full px-5 py-1.5 mb-3 shadow-lg shrink-0">
           <div className="w-8 h-8 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center font-display font-900 text-base shrink-0">
             ?
           </div>
